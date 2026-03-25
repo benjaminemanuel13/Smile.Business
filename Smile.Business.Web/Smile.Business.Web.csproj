@@ -4,6 +4,7 @@
     <ProjectReference Include="..\Smile.Business.Business\Smile.Business.Business.csproj" />
     <ProjectReference Include="..\Smile.Business.Common\Smile.Business.Common.csproj" />
     <ProjectReference Include="..\Smile.Business.Data\Smile.Business.Data.csproj" />
+    <ProjectReference Include="..\Smile.Business.Agents\Smile.Business.Agents.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
