@@ -1,10 +1,14 @@
 using Smile.Business.Web.Components;
-
+using Microsoft.EntityFrameworkCore;
+using Smile.Business.Data;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
+
+builder.Services.AddDbContext<SmileDbContext>(options =>
+    options.UseSqlServer(Environment.GetEnvironmentVariable("SmileBusinessContext")));
 
 var app = builder.Build();
 

@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="Smile.Business.Business/Smile.Business.Business.csproj" />
+  <Project Path="Smile.Business.Common/Smile.Business.Common.csproj" />
+  <Project Path="Smile.Business.Data/Smile.Business.Data.csproj" />
   <Project Path="Smile.Business.Web/Smile.Business.Web.csproj" />
 </Solution>
